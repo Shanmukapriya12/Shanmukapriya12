@@ -1,91 +1,96 @@
 
-<!-- ===================== HEADER ===================== -->
+<!-- ============== MIDNIGHT BLUE HEADER ============== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102A43,100:0077B6&height=230&section=header&text=SHANMUKA%20PRIYA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=230&section=header&text=SHANMUKA%20PRIYA&fontSize=48&fontColor=38BDF8&fontAlignY=40&desc=ASPIRING%20SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=65" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Software+Engineer;Full+Stack+Developer;Building+Real-World+Applications;Learning+%7C+Building+%7C+Growing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;Full+Stack+Developer;Java+%7C+Python+%7C+SQL;Building+Real-World+Applications;Learning+%7C+Building+%7C+Growing" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=shanmukapriya12&label=PROFILE+VIEWS&color=0077B6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=shanmukapriya12&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
+<!-- ============== ABOUT ME ============== -->
 
-## 👩‍💻 About Me
+## <img src="https://img.icons8.com/fluency/48/user-female-circle.png" width="27"/> About Me
 
-<img align="right" width="240" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanmukapriya12&layout=compact&theme=tokyonight&hide_border=true" />
+<img align="right" width="210" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanmukapriya12&layout=compact&theme=tokyonight&hide_border=true" />
 
-Hello! I'm **Shanmuka Priya**, an aspiring Software Engineer and Full Stack Developer who enjoys building practical applications and exploring modern technologies.
+Hello! I'm **Shanmuka Priya**, an aspiring Software Engineer and Full Stack Developer passionate about building innovative and practical software applications.
 
 🎓 B.E. Computer Science and Engineering (Artificial Intelligence).
 
 💻 Interested in Software Engineering and Full Stack Development.
 
-🌱 Currently strengthening my skills in Java, Python, SQL and Web Development.
+🌱 Strengthening my knowledge of Java, Python, SQL and Web Technologies.
 
-🚀 Passionate about developing useful and user-friendly applications.
+🚀 Passionate about developing user-friendly applications.
 
 🧠 Interested in problem-solving and continuous learning.
 
 🤝 Open to internships, collaborations and learning opportunities.
 
-🎯 Goal: To become a skilled Software Engineer and contribute to innovative technology solutions.
+🎯 Goal: To become a skilled Software Engineer.
 
 <br clear="right"/>
 
 ---
 
-<!-- ===================== SKILLS ===================== -->
+<!-- ============== TECHNICAL SKILLS ============== -->
 
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=java,python,js" />
 </p>
 
 ### 🌐 Frontend Development
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=html,css,react" />
 </p>
 
 ### 🗄️ Database & Backend
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=mysql,supabase" />
 </p>
 
 ### ⚙️ Tools & Platforms
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
 </p>
 
 ### 📚 Core Concepts
 
-- Object-Oriented Programming (OOP)
-- Database Management Systems
-- SQL and Relational Databases
-- Software Development
-- Responsive Web Development
-- Data Structures and Algorithms (Currently Learning)
+<p>
+<img src="https://img.shields.io/badge/Object%20Oriented%20Programming-1E3A5F?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBMS-1E3A5F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SQL-1E3A5F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Web%20Development-1E3A5F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Responsive%20Design-1E3A5F?style=for-the-badge"/>
+</p>
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
+<!-- ============== PROJECTS ============== -->
 
 ## 🚀 Featured Projects
 
 ### 💊 SmartDose
 **Smart Medication Reminder & Adherence Monitoring System**
+
+<img src="https://img.shields.io/badge/Mobile%20Application-0D47A1?style=flat-square"/>
+<img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
 
 A mobile-based application designed to help patients manage medications and monitor daily medication adherence.
 
@@ -104,7 +109,11 @@ A mobile-based application designed to help patients manage medications and moni
 ### ❤️ CardioSense AI
 **Intelligent ECG-Based Cardiac Risk Prediction & Decision Support System**
 
-An intelligent application that analyzes ECG signals and supports preliminary cardiac risk assessment using signal processing and machine learning techniques.
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-5B21B6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-312E81?style=flat-square"/>
+
+An intelligent application that analyzes ECG signals and supports preliminary cardiac risk assessment.
 
 **Key Features**
 - ECG signal preprocessing.
@@ -121,6 +130,10 @@ An intelligent application that analyzes ECG signals and supports preliminary ca
 ### 🏠 Smart Hostel Management
 **Smart Hostel Room Allocation & Maintenance Management System**
 
+<img src="https://img.shields.io/badge/Management%20System-1E40AF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white"/>
+
 A digital hostel management solution designed to simplify hostel operations and improve communication between students and wardens.
 
 **Key Features**
@@ -135,15 +148,15 @@ A digital hostel management solution designed to simplify hostel operations and 
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
+<!-- ============== GITHUB ANALYTICS ============== -->
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shanmukapriya12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shanmukapriya12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=8B5CF6&text_color=FFFFFF" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanmukapriya12&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanmukapriya12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF" />
 
 </div>
 
@@ -153,7 +166,7 @@ A digital hostel management solution designed to simplify hostel operations and 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=shanmukapriya12&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8" width="75%" />
+<img src="https://streak-stats.demolab.com?user=shanmukapriya12&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8" width="80%" />
 
 </div>
 
@@ -163,13 +176,13 @@ A digital hostel management solution designed to simplify hostel operations and 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shanmukapriya12&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shanmukapriya12&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
-<!-- ===================== CERTIFICATIONS ===================== -->
+<!-- ============== CERTIFICATIONS ============== -->
 
 ## 🏅 Certifications & Continuous Learning
 
@@ -182,34 +195,34 @@ A digital hostel management solution designed to simplify hostel operations and 
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
+<!-- ============== CONNECT ============== -->
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/shanmukapriya12">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
 <a href="https://www.linkedin.com/in/shanmukapriya-edara-b9b0a1282/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ===================== FOOTER ===================== -->
+<!-- ============== FOOTER ============== -->
 
 <div align="center">
 
-### 💙 Developer Mindset
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102A43,100:0077B6&height=130&section=footer"/>
+
+### 💙 DEVELOPER MINDSET
 
 **"Code with Purpose. Learn with Passion. Build with Confidence."**
 
-Always learning, always building, and always improving.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:102A43,100:050816&height=120&section=footer" />
+<sub>Always learning. Always building. Always improving.</sub>
 
 </div>
